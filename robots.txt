@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roushdy-hegazy.github.io/sitemap.xml
+Sitemap: https://roushdy-hegazy.github.io/hikam-ataiyya-full/sitemap.xml
+Sitemap: https://roushdy-hegazy.github.io/hikam-ataiyya-mukhtasar/sitemap.xml
+Sitemap: https://roushdy-hegazy.github.io/hikam-ataiyya-reading-guide/sitemap.xml
